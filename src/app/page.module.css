@@ -1,0 +1,83 @@
+/* app/page.module.css - Updated CSS */
+
+/* --- Container Styles --- */
+.appContainer {
+    /* * CORRECTION: Use flexbox for easy column centering.
+     * Use min-height: 100vh to ensure it fills the entire viewport.
+     */
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    align-items: center;    /* Center items horizontally (cross-axis) */
+    justify-content: center; /* Center items vertically (main-axis) */
+    
+    min-height: 100vh;
+    padding: 20px; /* Reduced base padding for responsiveness */
+    background-color: #b30c4e; /* Keeping the soft background for a gentler look */
+    text-align: center;
+}
+
+/* --- Button Styles (.appContainer button) --- */
+.appContainer button {
+    background-color: #8a05a5; /* Deep purple */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-style: italic;
+    cursor: pointer;
+    width: 200px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-bottom: 30px; /* Space below the button */
+
+    /* Responsive Sizing (Mobile First) */
+    padding: 12px 24px;
+    font-size: 1.5em; /* Adjusted base size for mobile */
+   
+}
+
+.button:hover {
+    background-color: #6a0480; /* Slightly darker on hover */
+    transform: scale(1.05); /* Added subtle hover effect */
+}
+
+
+/* --- Heading Styles (.appContainer h1) --- */
+.heading {
+    color: #4a0379; /* Darker purple */
+    border: none;
+    font-style: italic;
+    margin: 0;
+
+    /* Responsive Sizing (Mobile First) */
+    font-size: 1.5em; /* Adjusted base size for mobile */
+    padding: 0 10px; /* Ensure padding on small screens */
+}
+
+
+/* --- Media Queries for Responsiveness --- */
+
+/* Tablet-sized screens and up (e.g., width > 600px) */
+@media (min-width: 600px) {
+    .button {
+        /* Increase button size for tablets */
+        font-size: 2em; /* Matches your original 2em */
+        padding: 15px 30px;
+        min-width: 300px; /* Matches your original 300px width */
+    }
+    
+    .heading {
+        /* Increase heading size for tablets */
+        font-size: 2em; /* Matches your original 2em */
+    }
+}
+
+/* Desktop-sized screens and up (e.g., width > 992px) */
+@media (min-width: 992px) {
+    .button {
+        font-size: 2.2em;
+        min-width: 350px;
+    }
+    
+    .heading {
+        font-size: 2.5em;
+    }
+}

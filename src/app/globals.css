@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    padding: 0;
+    /* Soft, dreamy background - light lavender/pink */
+    background-color: #a00744; 
+    color: #37045a; /* Deep purple text color fallback */
+    overflow-x: hidden; /* Prevents horizontal scrollbar from grid gaps */
+}
+
+button:hover {
+    background-color: #04af04;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 2em;
+    width: 300px;
+    font-style: italic;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
